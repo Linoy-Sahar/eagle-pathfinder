@@ -1,0 +1,44 @@
+# ── Build output ──────────────────────────────────────────────────────────
+build/
+eagle_simulator
+*.o
+*.a
+*.dylib
+
+# ── Generated data files (created at runtime) ─────────────────────────────
+data/therm_res.txt
+data/result.bmp
+data/path.txt
+
+# ── macOS ─────────────────────────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+
+# ── Windows / Visual Studio (legacy) ──────────────────────────────────────
+Debug/
+Release/
+.vs/
+*.exe
+*.dll
+*.lib
+*.ilk
+*.pdb
+*.suo
+*.user
+*.ipch
+*.tlog
+*.log
+*.obj
+*.idb
+*.ncb
+*.sdf
+*.opensdf
+
+# ── Editor / IDE ──────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*~
+
+# ── Claude Code ───────────────────────────────────────────────────────────
+.claude/settings.local.json
