@@ -1,4 +1,4 @@
-# Eagle Flight Path Simulator
+# Eagle Pathfinder
 
 A C simulation of an eagle navigating cross-country using thermal updrafts (rising columns of warm air). The eagle glides freely but loses altitude — it must locate and use thermals to stay airborne and reach its destination in the shortest time.
 
